@@ -27,9 +27,9 @@ public class EmployeeTree {
         return root;
     }
     
-    // Builds a complete Binary Tree level-by-level from a given list of employees using a Queue
+    //Complete Binary Tree level-by-level from a given list of employees using a Queue
     public void buildTreeFromList(List<Employee> employees) {
-        this.root = null; // Reset root to ensure fresh tree building
+        this.root = null; //Reset root to ensure fresh tree building
         
         if (employees == null || employees.isEmpty()) {
             return;
