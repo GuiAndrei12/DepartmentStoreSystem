@@ -22,7 +22,7 @@ public class ConsoleView {
     
     //Displays the main menu options to the user
     public void displayMenu() {
-        System.out.println("\\n==================================================");
+        System.out.println("\n==================================================");
         System.out.println(" DEPARTMENT STORE MANAGEMENT SYSTEM ");
         System.out.println("==================================================");
         System.out.println(" 1. SORT - Sort Employees Alphabetically (QuickSort)");
@@ -54,7 +54,7 @@ public class ConsoleView {
         
         int count = (limit > 0 && limit < employees.size()) ? limit : employees.size();
         
-        System.out.println("\\n----------------------------------------------------------------------------------");
+        System.out.println("\n----------------------------------------------------------------------------------");
         System.out.printf("%-5s | %-30s | %-25s | %-15s%n", "No.", "NAME", "POSITION", "DEPARTMENT");
         System.out.println("----------------------------------------------------------------------------------");
         
@@ -75,14 +75,14 @@ public class ConsoleView {
     
     //Ask the user to enter a name for Binary Search
     public String readSearchName() {
-        System.out.print("\\nEnter employee name to search: ");
+        System.out.print("\nEnter employee name to search: ");
         return scanner.nextLine().trim();
     }
     
     //Ask the user for new employee details (Name, Position, Department)
     public String[] readNewEmployeeDetails() {
         
-        System.out.println("\\n--- ADD NEW EMPLOYEE ---");
+        System.out.println("\n--- ADD NEW EMPLOYEE ---");
         System.out.print("Enter Full Name: ");
         String name = scanner.nextLine().trim();
         

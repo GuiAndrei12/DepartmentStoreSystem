@@ -17,7 +17,7 @@ public class Employee {
     private String department;
 
     //Constructor
-    public Employee(String name, String managerType, String department) {
+    public Employee(String name, String position, String department) {
         this.name = name;
         this.position = position;
         this.department = department;

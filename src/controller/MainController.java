@@ -27,7 +27,7 @@ public class MainController {
     //Starts the main application loop
     // Carga inicial do arquivo padrao para teste
     public void start() {  
-        repository.loadEmployeesFromFile("Applicant_Form.txt");
+        repository.loadEmployeesFromFile("Applicants_Form.txt");
         
         boolean running = true;
         while (running) {
@@ -38,7 +38,7 @@ public class MainController {
                 case 1: //SORT (QuickSort)
                     repository.sortEmployeesByName();
                     view.displayMessage("\n[✓] Employees sorted alphabetically by name using QuickSort O(n log n).");
-                    view.displayEmployees(repository.getEmployees(), 0);
+                    view.displayEmployees(repository.getEmployees(), 20);
                     break;
                     
                 case 2: //SEARCH (Binary Search)
@@ -69,7 +69,7 @@ public class MainController {
                     if (added) {
                         view.displayMessage("\n[✓] New employee added successfully!");
                     } else {
-                        view.displayMessage("\n[X] Failed to add employee. Department must be one of the 9 valid store departments.");
+                        view.displayMessage("\n[X] Failed to add employee. Department must be one of the 9 valid store departments: Accounting, Customer Service, Finance, HR, IT Development, Marketing, Operations, Sales or Technical Support");
                     }
                     break;
                     

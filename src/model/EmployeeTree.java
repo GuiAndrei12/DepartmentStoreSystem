@@ -110,7 +110,37 @@ public class EmployeeTree {
         }
         
         System.out.println("==================================================\n");
+        System.out.println(" TREE METRICS ");
+        System.out.println("==================================================");
+        System.out.println(" Tree Height : " + getHeight());
+        System.out.println(" Total Node Count : " + getNodeCount());
+        System.out.println("==================================================\n");
     
+    }
+    
+    
+    //Calculates the height of the Binary Tree
+    public int getHeight() {
+        return calculateHeight(this.root); 
+    }
+    
+    private int calculateHeight(TreeNode node) {
+        if (node == null) {
+            return 0;
+        }
+        return 1 + Math.max(calculateHeight(node.getLeft()), calculateHeight(node.getRight()));
+    }
+    
+    //Calculates the total number of nodes in the Binary Tree
+    public int getNodeCount() {
+        return calculateNodeCount(this.root);
+    }
+    
+    private int calculateNodeCount(TreeNode node) {
+        if (node == null) {
+            return 0;
+        }
+        return 1 + calculateNodeCount(node.getLeft()) + calculateNodeCount(node.getRight());
     }
     
 }

@@ -53,13 +53,19 @@ public class EmployeeRepository {
                     String[] data = line.split(","); //Split the comma-separated line into an array of data fields
                     
                     //Ensure the line has all required columns before processing
-                    if (data.length >= 8) { 
+                    if (data.length >= 6) { 
                         String firstName = data[0].trim();
                         String lastName = data[1].trim(); 
                         String fullName = firstName + " " + lastName; 
                         String department = data[5].trim(); 
-                        String position = data[7].trim(); // Job title / position 
-                        
+
+                        String position = ""; 
+                            if (data.length > 7 && !data[7].trim().isEmpty()) {
+                                position = data[7].trim();
+                            } else if (data.length > 6 && !data[6].trim().isEmpty()) {
+                                position = data[6].trim();
+                            }
+                    
                         //Instantiate a new Employee object and store it in our list
                         Employee emp = new Employee(fullName, position, department); 
                         employees.add(emp); 
